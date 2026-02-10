@@ -114,7 +114,7 @@ class _LockScreenState extends State<LockScreen> {
                 }
               },
               child: const Text(
-                'Forgot PIN?',
+                'Forgot PIN??',
                 style: TextStyle(color: Colors.red),
               ),
             ),
