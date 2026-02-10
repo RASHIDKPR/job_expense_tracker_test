@@ -1,0 +1,72 @@
+name: job_expense_tracker_test
+description: "Job Expense Tracker App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # PDF & sharing
+  pdf: ^3.10.7
+  printing: ^5.13.0
+  path_provider: ^2.1.2
+  share_plus: ^10.0.2
+
+  # State management
+  provider: ^6.0.5
+  intl: ^0.19.0
+
+  # Local storage & permissions
+  shared_preferences: ^2.2.2
+  file_picker: ^8.0.0
+  permission_handler: ^11.3.1
+
+  # Charts
+  fl_chart: ^0.66.2
+
+  # Utils
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
+    - assets/splash/
+
+# ============================
+# APP ICON CONFIGURATION
+# ============================
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
+
+# ============================
+# SPLASH SCREEN CONFIGURATION
+# ============================
+flutter_native_splash:
+  color: "#0A5FFF"
+  image: assets/splash/splash_logo.png
+  android: true
+  ios: false
+
+  android_12:
+    color: "#0A5FFF"
+    image: assets/splash/splash_logo.png
